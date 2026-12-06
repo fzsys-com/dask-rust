@@ -53,7 +53,7 @@ fn main() {
             println!("Workers: {}", args.workers);
             println!("Tasks: {}", scheduler.tasks.len());
         }
-        Some(Command::Help) | None => {
+        None => {
             use clap::CommandFactory;
             Args::command().print_help().unwrap();
         }

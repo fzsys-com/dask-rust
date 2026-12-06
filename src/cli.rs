@@ -35,8 +35,6 @@ pub enum Command {
     Reduce(ReduceArgs),
     /// Show scheduler info
     Info,
-    /// Help
-    Help,
 }
 
 #[derive(Debug, Clone, Parser)]
